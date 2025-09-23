@@ -1,7 +1,7 @@
 # Formwise
 
 Create simple forms, share a public link, collect responses, and view basic analytics.  
-A minimal full-stack project built with **Node/Express/MongoDB** and a **React/Vite** frontend.
+A full-stack project built with **Node/Express/MongoDB** and a **React/Vite** frontend.
 
 Why I created this: a compact, practical showcase of full-stack fundamentals—auth, CRUD, a public endpoint, and lightweight analytics.
 
