@@ -1,0 +1,28 @@
+# --- Node ---
+**/node_modules/
+
+# --- Env files (keep examples only) ---
+**/.env
+**/.env.*
+!**/.env.example
+
+# --- Build outputs / caches ---
+**/dist/
+**/build/
+**/.cache/
+**/.vite/
+
+# --- Logs ---
+**/*.log
+**/logs/
+
+# --- Tests / Coverage / Benchmarks ---
+**/coverage/
+backend/benchmarks/*.json
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
