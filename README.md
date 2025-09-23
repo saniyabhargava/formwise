@@ -128,13 +128,13 @@ Do not commit real .env files. Include these *.example files in the repo.
 Add your images or GIFs to docs/ and reference them here.
 
 Dashboard
-![Dashboard](docs/dashboard.png)
+![Dashboard](docs/Login.png)
 
 Public Form
-![Public Form](docs/public.png)
+![Public Form](docs/FormPage.png)
 
 Analytics
-![Analytics](docs/analytics.png)
+![Analytics](docs/Analytics.png)
 
 ---
 
